@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Identify the modifier in the following sentence:<br><b>Despite her exhaustion, Lila answered the questions confidently and with remarkable precision during the final debate.</b>",
+    "options": [
+      "exhaustion",
+      "confidently",
+      "debate",
+      "answered"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Which of the following sentences contains a misplaced modifier?",
+    "options": [
+      "The cyclist wearing a bright yellow jacket zoomed past us on the trail.",
+      "Covered in dust, the archaeologist gently lifted the ancient artefact.",
+      "She served sandwiches to the children on paper plates.",
+      "Hoping to win the prize, Mara submitted her entry early."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Pick the option that best explains why the following sentence uses a dangling modifier:<br><b>While rushing to finish the report, the deadline was missed.</b>",
+    "options": [
+      "The subject is clearly stated.",
+      "The modifier is too far from the verb.",
+      "The sentence lacks a logical subject who is rushing.",
+      "The verb is in the wrong tense."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which of the following correctly rewrites this sentence to fix the misplaced modifier?<br><b>Walking through the museum, the ancient sculptures fascinated the tourists.</b>",
+    "options": [
+      "The ancient sculptures, walking through the museum, fascinated the tourists.",
+      "Walking through the museum, the tourists were fascinated by the ancient sculptures.",
+      "The tourists fascinated the ancient sculptures by walking through the museum.",
+      "Fascinated by the museum, the sculptures were walked past by the tourists."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Which sentence contains a <b>correctly placed modifier</b>?",
+    "options": [
+      "Nearly she drove her car for two hours without noticing the flat tyre.",
+      "She almost found every book on the list for her assignment.",
+      "Walking slowly through the field, the wind blew against their backs.",
+      "He quietly placed the gift on the desk without anyone noticing."
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which sentence <b>contains a dangling modifier</b>?",
+    "options": [
+      "After reading the instructions carefully, the machine was finally operated.",
+      "While the rain fell heavily, the hikers continued on their way.",
+      "Exhausted from the journey, Maya collapsed on the couch.",
+      "Smiling confidently, the actor walked onto the stage."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Identify the misplaced modifier in the sentence below:<br><b>She nearly danced for six hours without a break.</b>",
+    "options": [
+      "nearly",
+      "without a break",
+      "danced",
+      "for six hours"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Which of the following is the <b>most effective revision</b> of this sentence <b>to avoid a dangling modifier?</b><br><b>Working late into the night, the project was completed on time.</b>",
+    "options": [
+      "Working late into the night, the deadline was met.",
+      "The project was completed on time, working late into the night.",
+      "Working late into the night, the team completed the project on time.",
+      "Completed on time, the project was working late into the night."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Choose the sentence with the correctly placed modifier:",
+    "options": [
+      "Almost during the interview, he told the truth.",
+      "During the interview, almost he told the truth.",
+      "He told the truth almost during the interview.",
+      "He almost told the truth during the interview."
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which sentence best corrects the misplaced modifier in this sentence?<br><b>Covered in frosting, the baker handed the child a cupcake.</b>",
+    "options": [
+      "The child was handed a cupcake by the baker covered in frosting.",
+      "The baker handed the child a cupcake covered in frosting.",
+      "The cupcake, covered in frosting, handed the child to the baker.",
+      "Covered in frosting, the child was handed a cupcake by the baker."
+    ],
+    "correct": 1
+  }
+]
